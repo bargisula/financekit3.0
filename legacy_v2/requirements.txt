@@ -1,0 +1,21 @@
+# 個人理財規劃系統 - 必要套件清單
+
+# 核心框架
+streamlit>=1.28.0
+
+# 資料處理
+pandas>=2.0.0
+numpy>=1.24.0
+
+# 視覺化
+plotly>=5.17.0
+
+# HTTP請求 (用於Groq API)
+requests>=2.31.0
+
+# 日期時間處理
+python-dateutil>=2.8.2
+
+# 可選套件 (提升效能)
+openpyxl>=3.1.0  # Excel檔案支援
+xlsxwriter>=3.1.0  # Excel輸出支援
