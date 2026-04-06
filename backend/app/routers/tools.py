@@ -1,6 +1,7 @@
-from fastapi import APIRouter
+from fastapi import APIRouter, HTTPException
 from app.core.calculators import tvm
-from app.schemas import TvmRequest
+from app.schemas import TvmRequest, AssetProjectionRequest, AssetProjectionResponse
+from app.core.calculators.asset_projection import calculate_asset_projection
 
 router = APIRouter(prefix="/tools", tags=["Financial Tools"])
 
@@ -18,3 +19,10 @@ def calculate_pv_api(data: TvmRequest):
 def calculate_pmt_api(data: TvmRequest):
     result = tvm.calculate_pmt(data.rate, data.nper, data.pv, data.fv, data.end_of_period)
     return {"payment": round(result, 2)}
+
+@router.post("/asset-projection", response_model=AssetProjectionResponse)
+def project_assets(data: AssetProjectionRequest):
+    try:
+        return calculate_asset_projection(data)
+    except Exception as e:
+        raise HTTPException(status_code=400, detail=str(e))

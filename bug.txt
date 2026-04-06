@@ -1,0 +1,19 @@
+Download the React DevTools for a better development experience: https://reactjs.org/link/react-devtools
+2
+ClientManager.tsx:112 Uncaught ReferenceError: Activity is not defined
+    at ClientManager (ClientManager.tsx:112:51)
+chunk-PJEEZAML.js?v=08f86b60:14032 The above error occurred in the <ClientManager> component:
+
+    at ClientManager (http://localhost:3001/src/pages/Tools/ClientManager.tsx:36:26)
+    at div
+    at div
+    at main
+    at div
+    at AppLayout (http://localhost:3001/src/App.tsx:45:39)
+    at ClientProvider (http://localhost:3001/src/context/ClientContext.tsx:20:34)
+    at App
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+chunk-PJEEZAML.js?v=08f86b60:19413 Uncaught ReferenceError: Activity is not defined
+    at ClientManager (ClientManager.tsx:112:51)

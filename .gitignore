@@ -3,7 +3,14 @@ venv/
 __pycache__/
 *.py[cod]
 .env
+*.env.*
+
+# 客戶資料 — 絕對不可上傳 GitHub
 *.db
+*.sqlite
+*.sqlite3
+backend/financekit.db
+backend/data/
 
 # Node.js
 node_modules/
@@ -16,3 +23,8 @@ dist/
 .idea/
 Thumbs.db
 Desktop.ini
+
+# 敏感設定
+backend/.env
+frontend/.env
+secrets.json
